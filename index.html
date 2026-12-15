@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>vana — 音樂製作・電影配樂・廠牌</title>
+<meta name="description" content="vana 是位於中壢的音樂製作工作室，專注於編曲、錄音、混音與電影配樂，並經營獨立廠牌。">
+<meta name="theme-color" content="#0d0c0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Noto+Serif+TC:wght@300;500&amp;family=Noto+Sans+TC:wght@300;400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="m-hero" style="position: relative; height: 100vh; min-height: 720px; overflow: hidden; background: #0d0c0b; color: #e8e2d6; font-family: 'Noto Sans TC', sans-serif; font-weight: 300; display: flex; flex-direction: column">
+
+<div aria-hidden="true" style="position: absolute; right: -3vw; bottom: -9vw; font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 400; font-size: clamp(220px, 34vw, 560px); line-height: 1; letter-spacing: -0.02em; color: #1a1815; pointer-events: none; user-select: none; white-space: nowrap">vana</div>
+<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none">
+<div class="vana-light" style="position: absolute; left: 76%; top: -30vh; width: 70vw; height: 140vh; transform: translateX(-50%) rotate(14deg); transform-origin: 50% 0; filter: blur(40px); mix-blend-mode: screen">
+<div style="width: 100%; height: 100%; clip-path: polygon(44% 0, 56% 0, 100% 100%, 0 100%); background: linear-gradient(to bottom, rgba(236, 200, 140, 0.26), rgba(236, 200, 140, 0.10) 50%, rgba(236, 200, 140, 0) 90%)"></div>
+</div>
+<div class="vana-light slow" style="position: absolute; left: 88%; top: -30vh; width: 40vw; height: 130vh; transform: translateX(-50%) rotate(14deg); transform-origin: 50% 0; filter: blur(50px); mix-blend-mode: screen">
+<div style="width: 100%; height: 100%; clip-path: polygon(45% 0, 55% 0, 100% 100%, 0 100%); background: linear-gradient(to bottom, rgba(236, 200, 140, 0.14), rgba(236, 200, 140, 0) 85%)"></div>
+</div>
+<div class="vana-light" style="position: absolute; left: 62%; bottom: -10vh; width: 62vw; height: 26vh; transform: translateX(-50%); background: radial-gradient(ellipse at center, rgba(236, 200, 140, 0.16), rgba(236, 200, 140, 0) 70%); mix-blend-mode: screen"></div>
+</div>
+
+<div>
+<header class="nav-head" style="max-width: 1200px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between; font-family: 'Noto Sans TC', sans-serif; font-weight: 300; color: #e8e2d6; position: relative; z-index: 2">
+<a href="index.html" style="display: flex; align-items: baseline; gap: 12px; color: #e8e2d6; text-decoration: none; min-height: 44px; align-content: center">
+<span style="font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; letter-spacing: 0.25em">vana</span>
+<span class="nav-sub" style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 16px; color: #a39c90">Records &amp; Film Score</span>
+</a>
+<nav class="nav-links" aria-label="主選單" style="display: flex; flex-wrap: wrap; gap: 32px; font-size: 14px; letter-spacing: 0.15em">
+<a href="production.html" style="color: #e8e2d6; text-decoration: none; padding: 6px 0; border-bottom: 1px solid transparent">音樂製作</a>
+<a href="scores.html" style="color: #e8e2d6; text-decoration: none; padding: 6px 0; border-bottom: 1px solid transparent">電影配樂</a>
+<a href="artists.html" style="color: #e8e2d6; text-decoration: none; padding: 6px 0; border-bottom: 1px solid transparent">廠牌藝人</a>
+<a href="studio.html" style="color: #e8e2d6; text-decoration: none; padding: 6px 0; border-bottom: 1px solid transparent">工作室</a>
+<a href="contact.html" style="color: #c9a46a; text-decoration: none; padding: 6px 0; border-bottom: 1px solid transparent">聯絡我們</a>
+
+</nav>
+<button class="nav-burger" type="button" aria-label="開啟選單" id="menu-open" aria-controls="menu" aria-expanded="false" style="width: 48px; height: 48px; margin-right: -12px; background: none; border: 0; padding: 0; cursor: pointer; flex-direction: column; align-items: center; justify-content: center; gap: 7px">
+<span style="display: block; width: 24px; height: 1px; background: #e8e2d6"></span>
+<span style="display: block; width: 24px; height: 1px; background: #e8e2d6"></span>
+</button>
+</header>
+
+<div id="menu" hidden role="dialog" aria-modal="true" aria-label="選單" style="position: fixed; inset: 0; z-index: 100; background: #0d0c0b; color: #e8e2d6; font-family: 'Noto Sans TC', sans-serif; font-weight: 300; display: flex; flex-direction: column; padding: 16px 20px 32px; box-sizing: border-box; overflow-y: auto">
+<div style="display: flex; align-items: center; justify-content: space-between">
+<a href="index.html" style="font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; letter-spacing: 0.25em; color: #e8e2d6; text-decoration: none; min-height: 48px; display: flex; align-items: center">vana</a>
+<button type="button" aria-label="關閉選單" id="menu-close" style="width: 48px; height: 48px; margin-right: -12px; background: none; border: 0; padding: 0; cursor: pointer; display: flex; align-items: center; justify-content: center">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#e8e2d6" stroke-width="1.2"><path d="M3 3 L19 19 M19 3 L3 19"></path></svg>
+</button>
+</div>
+<nav aria-label="主選單" style="display: flex; flex-direction: column; margin-top: 40px; border-top: 1px solid #2a2724">
+<a href="index.html" style="display: flex; align-items: baseline; gap: 16px; padding: 20px 0; border-bottom: 1px solid #2a2724; color: #e8e2d6; text-decoration: none">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; color: #8a8378; width: 24px">00</span>
+<span style="font-family: 'Noto Serif TC', serif; font-size: 26px; letter-spacing: 0.1em">首頁</span>
+</a>
+<a href="production.html" style="display: flex; align-items: baseline; gap: 16px; padding: 20px 0; border-bottom: 1px solid #2a2724; color: #e8e2d6; text-decoration: none">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; color: #8a8378; width: 24px">01</span>
+<span style="font-family: 'Noto Serif TC', serif; font-size: 26px; letter-spacing: 0.1em">音樂製作</span>
+</a>
+<a href="scores.html" style="display: flex; align-items: baseline; gap: 16px; padding: 20px 0; border-bottom: 1px solid #2a2724; color: #e8e2d6; text-decoration: none">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; color: #8a8378; width: 24px">02</span>
+<span style="font-family: 'Noto Serif TC', serif; font-size: 26px; letter-spacing: 0.1em">電影配樂</span>
+</a>
+<a href="artists.html" style="display: flex; align-items: baseline; gap: 16px; padding: 20px 0; border-bottom: 1px solid #2a2724; color: #e8e2d6; text-decoration: none">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; color: #8a8378; width: 24px">03</span>
+<span style="font-family: 'Noto Serif TC', serif; font-size: 26px; letter-spacing: 0.1em">廠牌藝人</span>
+</a>
+<a href="studio.html" style="display: flex; align-items: baseline; gap: 16px; padding: 20px 0; border-bottom: 1px solid #2a2724; color: #e8e2d6; text-decoration: none">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; color: #8a8378; width: 24px">04</span>
+<span style="font-family: 'Noto Serif TC', serif; font-size: 26px; letter-spacing: 0.1em">工作室</span>
+</a>
+<a href="contact.html" style="display: flex; align-items: baseline; gap: 16px; padding: 20px 0; border-bottom: 1px solid #2a2724; color: #e8e2d6; text-decoration: none">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; color: #8a8378; width: 24px">05</span>
+<span style="font-family: 'Noto Serif TC', serif; font-size: 26px; letter-spacing: 0.1em">聯絡我們</span>
+</a>
+
+</nav>
+<div style="margin-top: auto; padding-top: 40px; display: flex; flex-direction: column; gap: 10px; font-size: 14px; color: #a39c90">
+<span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 16px">Zhongli, Taiwan</span>
+<span>LINE　@[LINE ID]</span>
+<span>[EMAIL]</span>
+</div>
+</div>
+
+
+<div class="nav-bar" style="position: fixed; left: 0; right: 0; bottom: 0; z-index: 90; gap: 10px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: #0d0c0b; border-top: 1px solid #2a2724; font-family: 'Noto Sans TC', sans-serif; font-size: 14px; letter-spacing: 0.15em; box-sizing: border-box">
+<a href="https://line.me/R/ti/p/[LINE ID]" style="flex: 1; min-height: 48px; display: flex; align-items: center; justify-content: center; border: 1px solid #5a554e; color: #e8e2d6; text-decoration: none">LINE 諮詢</a>
+<a href="contact.html" style="flex: 1; min-height: 48px; display: flex; align-items: center; justify-content: center; background: #e8e2d6; color: #0d0c0b; text-decoration: none">合作洽詢</a>
+</div>
+
+</div>
+
+<main style="position: relative; z-index: 1; flex: 1; width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 36px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 16px; letter-spacing: 0.4em; color: #c9a46a">MUSIC PRODUCTION · FILM SCORE · RECORDS</div>
+<h1 style="margin: 0; font-family: 'Noto Serif TC', serif; font-weight: 300; font-size: clamp(52px, 8.5vw, 128px); line-height: 1.12; letter-spacing: 0.04em">為聲音<br>留一盞燈。</h1>
+<p style="margin: 0; max-width: 460px; font-size: 17px; line-height: 2; color: #b8b1a5">編曲、錄音、混音與電影配樂。從一首歌的第一個和弦，到一部電影的最後一個鏡頭。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<a href="scores.html" style="padding: 16px 32px; background: #e8e2d6; color: #0d0c0b; font-size: 14px; letter-spacing: 0.2em">配樂作品</a>
+<a href="contact.html" style="padding: 15px 31px; border: 1px solid #5a554e; font-size: 14px; letter-spacing: 0.2em">合作洽詢</a>
+</div>
+</main>
+
+<div class="m-entries-wrap" style="position: relative; z-index: 1; width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 32px 36px; box-sizing: border-box">
+<div class="m-entries" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); border-top: 1px solid #2a2724">
+<a href="production.html" style="display: flex; align-items: baseline; gap: 16px; padding: 24px 0">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; color: #8a8378">01</span>
+<span style="font-family: 'Noto Serif TC', serif; font-size: 18px; letter-spacing: 0.12em">音樂製作</span>
+</a>
+<a href="scores.html" style="display: flex; align-items: baseline; gap: 16px; padding: 24px 0">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; color: #8a8378">02</span>
+<span style="font-family: 'Noto Serif TC', serif; font-size: 18px; letter-spacing: 0.12em">電影配樂</span>
+</a>
+<a href="artists.html" style="display: flex; align-items: baseline; gap: 16px; padding: 24px 0">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; color: #8a8378">03</span>
+<span style="font-family: 'Noto Serif TC', serif; font-size: 18px; letter-spacing: 0.12em">廠牌藝人</span>
+</a>
+<div style="display: flex; align-items: baseline; justify-content: flex-end; padding: 24px 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 16px; color: #8a8378">Zhongli, Taiwan</div>
+</div>
+</div>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>
